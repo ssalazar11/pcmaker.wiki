@@ -16,5 +16,7 @@
 
 **4.	Diagrama de arquitectura**
 
+![image](https://github.com/ssalazar11/pcmaker/assets/72822704/15851144-d9ed-48b5-b826-571e37040937)
+
 
 
