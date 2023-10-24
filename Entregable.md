@@ -1,6 +1,6 @@
 ## 1.	Logo equipo
 
-![image](https://github.com/ssalazar11/pcmaker/assets/72822704/bda9163d-50c1-4310-aad5-160f572ce832)
+![image](https://github.com/ssalazar11/pcmaker/assets/72822704/4dac9b24-5108-4583-8721-daced0c3d4f7)
 
 ## 2.	Modelo verbal definitivo
 
