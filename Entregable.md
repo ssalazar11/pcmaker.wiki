@@ -12,7 +12,8 @@ Nuestro objetivo es destacar como la empresa más eficiente en el ámbito de la 
 
 ## 3.	Diagrama de clases
 
-![image](https://github.com/ssalazar11/pcmaker/assets/72822704/2b484fbb-8043-4329-8848-76eb0833d4c6)
+![image](https://github.com/ssalazar11/pcmaker/assets/72822704/f34502d8-deba-41b9-bac2-760b7809b601)
+
 
 ## 4.	Diagrama de arquitectura
 
