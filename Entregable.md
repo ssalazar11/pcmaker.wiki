@@ -16,7 +16,7 @@ Nuestro objetivo es destacar como la empresa más eficiente en el ámbito de la 
 
 ## 4.	Diagrama de arquitectura
 
-![image](https://github.com/ssalazar11/pcmaker/assets/72822704/15851144-d9ed-48b5-b826-571e37040937)
+![image](https://github.com/ssalazar11/pcmaker/assets/72822704/2a7ffa0a-3e7d-4255-8239-dfa67675ae34)
 
 
 
