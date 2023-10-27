@@ -12,7 +12,7 @@ Nuestro objetivo es destacar como la tienda online más eficiente en el ámbito 
 
 ## 3.	Diagrama de clases
 
-![image](https://github.com/ssalazar11/pcmaker/assets/72822704/87ef0881-3d55-496c-9b8e-f8bb025c714e)
+![image](https://github.com/ssalazar11/pcmaker/assets/72822704/87990b9e-1745-43bf-9f81-ad5b9b2ff6cb)
 
 
 ## 4.	Diagrama de arquitectura
