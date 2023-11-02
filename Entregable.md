@@ -15,9 +15,14 @@ Nuestro objetivo es destacar como la tienda online más eficiente en el ámbito 
 ![image](https://github.com/ssalazar11/pcmaker/assets/72822704/87990b9e-1745-43bf-9f81-ad5b9b2ff6cb)
 
 
-## 4.	Diagrama de arquitectura
+## 4.	Diagrama de arquitectura.
 
 ![image](https://github.com/ssalazar11/pcmaker/assets/72822704/2a7ffa0a-3e7d-4255-8239-dfa67675ae34)
+
+Actualizacion Diagrama de arquitectura.
+
+![image](https://github.com/ssalazar11/pcmaker/assets/72822704/f1928988-8e5b-4de4-a64c-174b3776bef2)
+
 
 
 
