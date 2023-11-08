@@ -5,4 +5,4 @@ Toco por consola ejecutar los siguientes comandos:
 `php artisan vendor:publish --provider="Barryvdh\DomPDF\ServiceProvider"`
 
 ## Ordenar los productos de menor a mayor por precio:
-Esta funcionalidad se implementa en el archivo productController desde la linea 21 a la 22. Tambien se añadio un boton en la linea 30 para activar el filtrado de los productos.
+Esta funcionalidad se implementa en el archivo productController desde la linea 21 a la 22. Tambien se añadio un boton en la linea 30 del archivo index.blade.php en la carpeta product para activar el filtrado de los productos.
