@@ -1,1 +1,3 @@
-La forma en la cual organizamos el proyecto es usando Laravel Pint, si necesita organizar el proyecto con esta funcionalidad debe de ingresar la siguiente linea en la terminal estando en el root del proyecto: `./vendor/bin/pint`
+Para mantener todos los archivos del proyecto con la misma estetica y de forma organizados vamos a usar Laravel Pint
+
+`./vendor/bin/pint`
