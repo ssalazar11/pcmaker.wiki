@@ -17,7 +17,8 @@ Nuestro objetivo es destacar como la tienda online más eficiente en el ámbito 
 
 ## 4.	Diagrama de arquitectura.
 
-![image](https://github.com/ssalazar11/pcmaker/assets/72822704/f1928988-8e5b-4de4-a64c-174b3776bef2)
+![image](https://github.com/ssalazar11/pcmaker/assets/72822704/f3347872-aeb1-4b70-82ee-25f418f170e2)
+
 
 
 
